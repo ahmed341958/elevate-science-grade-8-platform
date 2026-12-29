@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Science Grade 8 — Practice &amp; Quiz</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --accent:#38bdf8; --accent2:#22c55e; --accent3:#f59e0b; --danger:#ef4444; --text:#f8fafc; --muted:#94a3b8; --border:#334155; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+    body { background:linear-gradient(180deg,#0f172a,#111827); color:var(--text); min-height:100vh; padding:1.5rem 1rem 3rem; }
+    .container { max-width:780px; margin:0 auto; }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem; flex-wrap:wrap; }
+    .back-btn { color:var(--accent); text-decoration:none; font-weight:700; font-size:0.92rem; }
+    .pill { background:var(--card); border:1px solid var(--border); padding:0.35rem 0.85rem; border-radius:999px; font-size:0.84rem; font-weight:700; color:#e2e8f0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:1.75rem; box-shadow:0 12px 28px rgba(0,0,0,0.28); }
+    h1 { font-size:1.55rem; margin-bottom:0.4rem; }
+    .subtitle { color:var(--muted); margin-bottom:1.2rem; font-size:0.95rem; }
+    .setup-grid { display:grid; gap:1rem; margin:1.25rem 0; }
+    label { font-weight:700; font-size:0.88rem; color:#cbd5e1; display:block; margin-bottom:0.35rem; }
+    input[type="text"], select { width:100%; padding:0.75rem 0.95rem; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:var(--text); font-size:0.95rem; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; gap:0.4rem; padding:0.85rem 1.4rem; border-radius:12px; border:none; cursor:pointer; font-weight:800; font-size:0.96rem; transition:transform .12s; }
+    .btn:hover { transform:translateY(-1px); }
+    .btn-primary { background:var(--accent); color:#0f172a; width:100%; }
+    .btn-next { background:var(--accent2); color:#0f172a; margin-top:1rem; }
+    .btn-warn { background:var(--accent3); color:#0f172a; text-decoration:none; }
+    .progress-wrap { height:8px; background:#0f172a; border-radius:999px; overflow:hidden; margin-bottom:1.2rem; }
+    .progress-bar { height:100%; background:linear-gradient(90deg,var(--accent),var(--accent2)); width:0%; transition:width .25s; }
+    .q-meta { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:0.75rem; }
+    .badge { font-size:0.75rem; font-weight:800; padding:0.2rem 0.65rem; border-radius:999px; text-transform:uppercase; }
+    .b-easy { background:rgba(34,197,94,0.2); color:#86efac; }
+    .b-medium { background:rgba(245,158,11,0.2); color:#fcd34d; }
+    .b-hard { background:rgba(239,68,68,0.2); color:#fca5a5; }
+    .b-lesson { background:rgba(56,189,248,0.18); color:#7dd3fc; }
+    .diagram-box { background:#0f172a; border:1px solid var(--border); border-radius:14px; padding:0.9rem; margin:0.9rem 0; display:flex; justify-content:center; align-items:center; min-height:110px; }
+    .q-text { font-size:1.18rem; font-weight:700; line-height:1.45; margin-bottom:1rem; }
+    .choices { display:grid; gap:0.65rem; }
+    .choice { text-align:left; padding:0.85rem 1rem; border-radius:12px; border:1px solid var(--border); background:#0f172a; color:var(--text); font-size:0.98rem; font-weight:600; cursor:pointer; transition:all .12s; }
+    .choice:hover:not(:disabled) { border-color:var(--accent); background:#172554; }
+    .choice.correct { border-color:var(--accent2); background:rgba(34,197,94,0.18); color:#bbf7d0; }
+    .choice.wrong { border-color:var(--danger); background:rgba(239,68,68,0.18); color:#fecaca; }
+    .tip-box { margin-top:1rem; padding:0.9rem 1rem; border-radius:12px; background:rgba(56,189,248,0.1); border:1px solid rgba(56,189,248,0.35); font-size:0.92rem; line-height:1.45; }
+    .hidden { display:none !important; }
+    .score-big { font-size:3rem; font-weight:900; color:var(--accent2); text-align:center; margin:0.75rem 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <a class="back-btn" href="index.html">← Back to Elevate Science Portal</a>
+      <span class="pill" id="modePill">Practice Mode</span>
+    </div>
+
+    <div id="setupCard" class="card">
+      <h1 id="setupTitle">Elevate Science Grade 8 — Practice</h1>
+      <p class="subtitle">Enter your name and pick a Trimester, a single Lesson, or All Lessons to start up to 20 interactive questions.</p>
+      <div class="setup-grid">
+        <div>
+          <label for="studentName">Student Name</label>
+          <input type="text" id="studentName" placeholder="Enter your name..." />
+        </div>
+        <div>
+          <label for="trimesterSelect">Trimester</label>
+          <select id="trimesterSelect"><option value="ALL">All Trimesters (Mixed Review)</option></select>
+        </div>
+        <div>
+          <label for="lessonSelect">Lesson</label>
+          <select id="lessonSelect"><option value="ALL">All Lessons (Mixed Review)</option></select>
+        </div>
+        <div>
+          <label for="diffSelect">Difficulty</label>
+          <select id="diffSelect">
+            <option value="all">All Levels (Easy, Medium &amp; Hard)</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary" id="startBtn">Start Questions</button>
+    </div>
+
+    <div id="quizCard" class="card hidden">
+      <div class="progress-wrap"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="q-meta">
+        <span class="badge b-lesson" id="qCounter">1 / 20</span>
+        <span class="badge b-easy" id="qDiff">EASY</span>
+        <span class="badge b-lesson" id="qUnit">Trimester</span>
+        <span class="badge b-lesson" id="qLesson">Lesson</span>
+      </div>
+      <div class="diagram-box" id="diagramBox"></div>
+      <div class="q-text" id="qText"></div>
+      <div class="choices" id="choicesBox"></div>
+      <div class="tip-box hidden" id="tipBox"></div>
+      <button class="btn btn-next hidden" id="nextBtn">Next Question →</button>
+    </div>
+
+    <div id="resultCard" class="card hidden" style="text-align:center;">
+      <h1 id="resHeading">Great Job!</h1>
+      <div class="score-big" id="resScore">0 / 20</div>
+      <p class="subtitle" id="resMsg"></p>
+      <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-top:1.25rem;">
+        <button class="btn btn-primary" style="width:auto;" onclick="location.reload()">Try Again</button>
+        <a class="btn btn-warn" id="gameLinkBtn" href="chutes-and-ladders.html">Play Chutes &amp; Ladders</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const params = new URLSearchParams(location.search);
+    const mode = params.get("mode") === "quiz" ? "quiz" : "practice";
+    const initTrimester = params.get("trimester") || "ALL";
+    const initLesson = params.get("lesson") || "ALL";
+    document.getElementById("modePill").textContent = mode === "quiz" ? "Quiz Mode" : "Practice Mode";
+    document.getElementById("setupTitle").textContent = mode === "quiz" ? "Elevate Science Grade 8 — Quiz" : "Elevate Science Grade 8 — Practice";
+
+    const SVG_MAP = {
+      body: `<svg width="120" height="84" viewBox="0 0 120 84"><path d="M60 74C10 44 24 8 60 28C96 8 110 44 60 74Z" fill="#f43f5e"/><path d="M28 44H48L55 30L66 58L73 44H92" fill="none" stroke="#fff" stroke-width="4"/></svg>`,
+      sci_method: `<svg width="200" height="84" viewBox="0 0 200 84"><circle cx="40" cy="42" r="22" fill="none" stroke="#38bdf8" stroke-width="5"/><line x1="56" y1="58" x2="72" y2="74" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/><text x="95" y="38" fill="#e2e8f0" font-size="13" font-weight="bold">Ask → Predict</text><text x="95" y="58" fill="#86efac" font-size="13" font-weight="bold">Test → Share</text></svg>`,
+      matter_states: `<svg width="210" height="84" viewBox="0 0 210 84"><rect x="18" y="24" width="38" height="38" rx="4" fill="#38bdf8"/><text x="37" y="75" text-anchor="middle" fill="#cbd5e1" font-size="10">Solid</text><path d="M84 48 Q94 26 104 48 T124 48" fill="none" stroke="#22c55e" stroke-width="4"/><text x="104" y="75" text-anchor="middle" fill="#cbd5e1" font-size="10">Liquid</text><circle cx="162" cy="36" r="6" fill="#f59e0b"/><circle cx="176" cy="46" r="5" fill="#f59e0b"/><circle cx="168" cy="24" r="4" fill="#f59e0b"/><text x="169" y="75" text-anchor="middle" fill="#cbd5e1" font-size="10">Gas</text></svg>`,
+      landforms: `<svg width="210" height="84" viewBox="0 0 210 84"><polygon points="20,70 65,18 110,70" fill="#64748b"/><polygon points="52,33 65,18 78,33" fill="#f8fafc"/><polygon points="85,70 135,34 185,70" fill="#475569"/><rect x="10" y="70" width="190" height="8" fill="#22c55e"/></svg>`,
+      plant_parts: `<svg width="160" height="90" viewBox="0 0 160 90"><rect x="76" y="38" width="8" height="36" fill="#22c55e"/><ellipse cx="62" cy="52" rx="14" ry="7" fill="#4ade80"/><ellipse cx="98" cy="52" rx="14" ry="7" fill="#4ade80"/><circle cx="80" cy="24" r="14" fill="#facc15"/><path d="M80 74 L68 86 M80 74 L80 88 M80 74 L92 86" stroke="#b45309" stroke-width="3"/></svg>`,
+      sky_observe: `<svg width="180" height="84" viewBox="0 0 180 84"><circle cx="52" cy="42" r="22" fill="#facc15"/><path d="M128 22 A20 20 0 1 0 148 54 A15 15 0 1 1 128 22 Z" fill="#e2e8f0"/></svg>`,
+      weather_types: `<svg width="180" height="84" viewBox="0 0 180 84"><circle cx="55" cy="36" r="16" fill="#facc15"/><path d="M72 52 Q68 32 88 30 Q100 18 118 28 Q138 28 136 48 Q138 56 124 56 L78 56 Z" fill="#94a3b8"/><line x1="88" y1="62" x2="84" y2="74" stroke="#38bdf8" stroke-width="3"/><line x1="106" y1="62" x2="102" y2="74" stroke="#38bdf8" stroke-width="3"/><line x1="124" y1="62" x2="120" y2="74" stroke="#38bdf8" stroke-width="3"/></svg>`,
+      sound_describe: `<svg width="180" height="84" viewBox="0 0 180 84"><path d="M15 42 Q35 12 55 42 T95 42 T135 42 T170 42" fill="none" stroke="#38bdf8" stroke-width="4"/></svg>`,
+      light_observe: `<svg width="180" height="84" viewBox="0 0 180 84"><circle cx="90" cy="42" r="18" fill="#fde047"/><line x1="90" y1="10" x2="90" y2="19" stroke="#fde047" stroke-width="4"/><line x1="90" y1="65" x2="90" y2="74" stroke="#fde047" stroke-width="4"/><line x1="58" y1="42" x2="67" y2="42" stroke="#fde047" stroke-width="4"/><line x1="113" y1="42" x2="122" y2="42" stroke="#fde047" stroke-width="4"/></svg>`
+    };
+    const defaultSvg = SVG_MAP.sci_method;
+
+    let allQs = [], pool = [], idx = 0, score = 0;
+
+    function shuffle(a) {
+      const b = a.slice();
+      for (let i = b.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [b[i], b[j]] = [b[j], b[i]];
+      }
+      return b;
+    }
+
+    const triSel = document.getElementById("trimesterSelect");
+    const lesSel = document.getElementById("lessonSelect");
+
+    function populateLessons(selectedTri, keepLesson = "ALL") {
+      const filteredQs = selectedTri === "ALL" ? allQs : allQs.filter(q => q.unit === selectedTri);
+      const lessons = [...new Set(filteredQs.map(q => q.lesson))];
+      lesSel.innerHTML = "";
+      const allOpt = document.createElement("option");
+      allOpt.value = "ALL";
+      allOpt.textContent = selectedTri === "ALL" ? "All Lessons (Mixed Review)" : `All Lessons in ${selectedTri}`;
+      lesSel.appendChild(allOpt);
+      lessons.forEach(l => {
+        const o = document.createElement("option");
+        o.value = l; o.textContent = l;
+        if (l === keepLesson) o.selected = true;
+        lesSel.appendChild(o);
+      });
+    }
+
+    triSel.addEventListener("change", () => {
+      populateLessons(triSel.value, "ALL");
+    });
+
+    fetch("questions.json")
+      .then(r => r.json())
+      .then(d => {
+        allQs = d.questions || [];
+        const trimesters = [...new Set(allQs.map(q => q.unit).filter(Boolean))];
+        trimesters.forEach(t => {
+          const o = document.createElement("option");
+          o.value = t; o.textContent = t;
+          if (t === initTrimester) o.selected = true;
+          triSel.appendChild(o);
+        });
+        if (initTrimester === "ALL" && initLesson !== "ALL") {
+          const match = allQs.find(q => q.lesson === initLesson);
+          if (match && match.unit) triSel.value = match.unit;
+        }
+        populateLessons(triSel.value, initLesson);
+      });
+
+    document.getElementById("startBtn").onclick = () => {
+      const name = document.getElementById("studentName").value.trim();
+      if (!name) { alert("Please enter your name first!"); return; }
+      const chosenTri = triSel.value;
+      const chosenLesson = lesSel.value;
+      const chosenDiff = document.getElementById("diffSelect").value;
+      let filtered = allQs.filter(q =>
+        (chosenTri === "ALL" || q.unit === chosenTri) &&
+        (chosenLesson === "ALL" || q.lesson === chosenLesson) &&
+        (chosenDiff === "all" || q.difficulty === chosenDiff)
+      );
+      if (!filtered.length) {
+        filtered = allQs.filter(q =>
+          (chosenTri === "ALL" || q.unit === chosenTri) &&
+          (chosenLesson === "ALL" || q.lesson === chosenLesson)
+        );
+      }
+      if (!filtered.length) filtered = allQs.slice();
+      pool = shuffle(filtered).slice(0, 20);
+      idx = 0; score = 0;
+
+      const gameParams = new URLSearchParams();
+      if (chosenTri !== "ALL") gameParams.set("trimester", chosenTri);
+      if (chosenLesson !== "ALL") gameParams.set("lesson", chosenLesson);
+      const qStr = gameParams.toString();
+      document.getElementById("gameLinkBtn").href = "chutes-and-ladders.html" + (qStr ? `?${qStr}` : "");
+
+      document.getElementById("setupCard").classList.add("hidden");
+      document.getElementById("quizCard").classList.remove("hidden");
+      renderQ();
+    };
+
+    function renderQ() {
+      const q = pool[idx];
+      document.getElementById("progressBar").style.width = ((idx / pool.length) * 100) + "%";
+      document.getElementById("qCounter").textContent = `${idx + 1} / ${pool.length}`;
+      const diffEl = document.getElementById("qDiff");
+      diffEl.textContent = q.difficulty.toUpperCase();
+      diffEl.className = `badge b-${q.difficulty}`;
+      document.getElementById("qUnit").textContent = q.unit || "";
+      document.getElementById("qLesson").textContent = q.lesson;
+      document.getElementById("diagramBox").innerHTML = SVG_MAP[q.svg] || defaultSvg;
+      document.getElementById("qText").innerHTML = q.q;
+      const box = document.getElementById("choicesBox");
+      box.innerHTML = "";
+      document.getElementById("tipBox").classList.add("hidden");
+      document.getElementById("nextBtn").classList.add("hidden");
+
+      const indexed = shuffle(q.choices.map((c, i) => ({ text: c, ok: i === q.answer })));
+      indexed.forEach(item => {
+        const btn = document.createElement("button");
+        btn.className = "choice";
+        btn.textContent = item.text;
+        btn.onclick = () => {
+          Array.from(box.children).forEach(b => b.disabled = true);
+          if (item.ok) { btn.classList.add("correct"); score++; }
+          else {
+            btn.classList.add("wrong");
+            Array.from(box.children).forEach((b, k) => { if (indexed[k].ok) b.classList.add("correct"); });
+          }
+          if (mode === "practice" || !item.ok) {
+            const tip = document.getElementById("tipBox");
+            tip.innerHTML = `<strong>${item.ok ? "Awesome!" : "Helpful Tip:"}</strong> ${q.tip}`;
+            tip.classList.remove("hidden");
+          }
+          document.getElementById("nextBtn").classList.remove("hidden");
+        };
+        box.appendChild(btn);
+      });
+    }
+
+    document.getElementById("nextBtn").onclick = () => {
+      idx++;
+      if (idx >= pool.length) {
+        document.getElementById("quizCard").classList.add("hidden");
+        document.getElementById("resultCard").classList.remove("hidden");
+        const name = document.getElementById("studentName").value.trim();
+        document.getElementById("resHeading").textContent = `Great Job, ${name}!`;
+        document.getElementById("resScore").textContent = `${score} / ${pool.length}`;
+        const pct = Math.round((score / pool.length) * 100);
+        document.getElementById("resMsg").textContent = pct >= 80 ? "You are a Science Star! ⭐" : "Keep practicing — you're doing great!";
+      } else {
+        renderQ();
+      }
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,4425 @@
+{
+ "title": "Savvas Elevate Science Grade 8",
+ "questions": [
+  {
+   "id": "g8_q1",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which best describes a hypothesis?",
+   "choices": [
+    "A testable explanation",
+    "A proven law",
+    "A final result",
+    "A personal taste"
+   ],
+   "answer": 0,
+   "tip": "It can be checked.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q2",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What should be written so others can repeat a test?",
+   "choices": [
+    "The procedure",
+    "Only the title",
+    "A guess about grades",
+    "The favorite result"
+   ],
+   "answer": 0,
+   "tip": "List the steps.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q3",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Which graph best shows change over time?",
+   "choices": [
+    "Line graph",
+    "Pie chart",
+    "Food web",
+    "Venn diagram"
+   ],
+   "answer": 0,
+   "tip": "Points joined in order.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q4",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What is a scientific theory?",
+   "choices": [
+    "A well-supported explanation",
+    "A wild guess",
+    "An untested idea",
+    "A single observation"
+   ],
+   "answer": 0,
+   "tip": "Backed by much evidence.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q5",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "Two factors are changed at once in a test. What is the problem?",
+   "choices": [
+    "You cannot tell which caused the result",
+    "The test has too much control",
+    "No data can exist",
+    "The hypothesis is proven"
+   ],
+   "answer": 0,
+   "tip": "Change one at a time.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q6",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "Which particle has a positive charge?",
+   "choices": [
+    "Proton",
+    "Neutron",
+    "Electron",
+    "Photon"
+   ],
+   "answer": 0,
+   "tip": "Found in the nucleus.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q7",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "Which particle has no charge?",
+   "choices": [
+    "Neutron",
+    "Proton",
+    "Electron",
+    "Ion"
+   ],
+   "answer": 0,
+   "tip": "Neutral.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q8",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "Where are electrons found?",
+   "choices": [
+    "Around the nucleus",
+    "Inside the protons",
+    "Only in the nucleus",
+    "Outside all matter"
+   ],
+   "answer": 0,
+   "tip": "In a cloud.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q9",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "What does the atomic number tell you?",
+   "choices": [
+    "Number of protons",
+    "Number of neutrons",
+    "Total particles",
+    "Number of bonds"
+   ],
+   "answer": 0,
+   "tip": "It identifies the element.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q10",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "An atom has 6 protons and 8 neutrons. What is its mass number?",
+   "choices": [
+    "14",
+    "6",
+    "8",
+    "48"
+   ],
+   "answer": 0,
+   "tip": "Add them.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q11",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "How is the modern periodic table ordered?",
+   "choices": [
+    "By atomic number",
+    "By color",
+    "By discovery date",
+    "By name"
+   ],
+   "answer": 0,
+   "tip": "Count protons.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q12",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "What are the columns called?",
+   "choices": [
+    "Groups",
+    "Periods",
+    "Rows",
+    "Shells"
+   ],
+   "answer": 0,
+   "tip": "They run up and down.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q13",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "What are the rows called?",
+   "choices": [
+    "Periods",
+    "Groups",
+    "Families",
+    "Bonds"
+   ],
+   "answer": 0,
+   "tip": "They run across.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q14",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "Which group is very unreactive?",
+   "choices": [
+    "Noble gases",
+    "Alkali metals",
+    "Halogens",
+    "Alkaline earth metals"
+   ],
+   "answer": 0,
+   "tip": "Helium is one.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q15",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "Why do elements in a group behave alike?",
+   "choices": [
+    "Similar valence electrons",
+    "Same mass",
+    "Same neutrons",
+    "Same color"
+   ],
+   "answer": 0,
+   "tip": "Outer electrons matter.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q16",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "Which electrons are involved in bonding?",
+   "choices": [
+    "Valence electrons",
+    "Inner electrons only",
+    "Protons",
+    "Neutrons"
+   ],
+   "answer": 0,
+   "tip": "The outer level.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q17",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "How many valence electrons make most atoms stable?",
+   "choices": [
+    "8",
+    "1",
+    "3",
+    "12"
+   ],
+   "answer": 0,
+   "tip": "The octet rule.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q18",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "How many valence electrons do alkali metals have?",
+   "choices": [
+    "1",
+    "2",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "tip": "Group 1.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q19",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "What does an electron dot diagram show?",
+   "choices": [
+    "Valence electrons",
+    "All neutrons",
+    "Atomic mass",
+    "The nucleus size"
+   ],
+   "answer": 0,
+   "tip": "Dots around a symbol.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q20",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "Why is neon unlikely to bond?",
+   "choices": [
+    "Its outer level is full",
+    "It has no electrons",
+    "It has no protons",
+    "It is a metal"
+   ],
+   "answer": 0,
+   "tip": "Noble gas.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q21",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "Which bond shares electrons?",
+   "choices": [
+    "Covalent",
+    "Ionic",
+    "Metallic only",
+    "Nuclear"
+   ],
+   "answer": 0,
+   "tip": "Co means together.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q22",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "Which bond forms by transfer of electrons?",
+   "choices": [
+    "Ionic",
+    "Covalent",
+    "Metallic",
+    "Magnetic"
+   ],
+   "answer": 0,
+   "tip": "Ions attract.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q23",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "What is an atom with a charge called?",
+   "choices": [
+    "Ion",
+    "Isotope",
+    "Molecule",
+    "Neutron"
+   ],
+   "answer": 0,
+   "tip": "It gained or lost electrons.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q24",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "Which compound is ionic?",
+   "choices": [
+    "Table salt",
+    "Water",
+    "Carbon dioxide",
+    "Methane"
+   ],
+   "answer": 0,
+   "tip": "A metal and nonmetal.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q25",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "Why do metals conduct electricity well?",
+   "choices": [
+    "Their valence electrons move freely",
+    "Their nuclei flow",
+    "They have no electrons",
+    "They share pairs that stay fixed"
+   ],
+   "answer": 0,
+   "tip": "A sea of electrons.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q26",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "In a solution, what gets dissolved?",
+   "choices": [
+    "Solute",
+    "Solvent",
+    "Filter",
+    "Precipitate"
+   ],
+   "answer": 0,
+   "tip": "Like sugar in tea.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q27",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "Which is a solution?",
+   "choices": [
+    "Salt water",
+    "Sand and water",
+    "Trail mix",
+    "Oil and water"
+   ],
+   "answer": 0,
+   "tip": "Evenly mixed.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q28",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What usually makes sugar dissolve faster?",
+   "choices": [
+    "Stirring",
+    "Cooling",
+    "Using one large lump",
+    "Leaving it still"
+   ],
+   "answer": 0,
+   "tip": "More contact.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q29",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What is a solution with no room for more solute?",
+   "choices": [
+    "Saturated",
+    "Dilute",
+    "Unsaturated",
+    "Pure"
+   ],
+   "answer": 0,
+   "tip": "It is full.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q30",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "A liquid has a pH of 2. What is it?",
+   "choices": [
+    "Acidic",
+    "Basic",
+    "Neutral",
+    "Pure water"
+   ],
+   "answer": 0,
+   "tip": "Below 7.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q31",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "Which is evidence of a chemical reaction?",
+   "choices": [
+    "A precipitate forms",
+    "Ice melts",
+    "Paper is cut",
+    "Sugar is crushed"
+   ],
+   "answer": 0,
+   "tip": "A new solid appears.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q32",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "What are the starting substances called?",
+   "choices": [
+    "Reactants",
+    "Products",
+    "Solutes",
+    "Catalysts"
+   ],
+   "answer": 0,
+   "tip": "They react.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q33",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What are the new substances called?",
+   "choices": [
+    "Products",
+    "Reactants",
+    "Solvents",
+    "Mixtures"
+   ],
+   "answer": 0,
+   "tip": "They are produced.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q34",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What kind of reaction absorbs heat?",
+   "choices": [
+    "Endothermic",
+    "Exothermic",
+    "Neutral",
+    "Physical"
+   ],
+   "answer": 0,
+   "tip": "Endo means in.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q35",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "What does a catalyst do?",
+   "choices": [
+    "Speeds a reaction without being used up",
+    "Adds mass to products",
+    "Stops all reactions",
+    "Becomes the main product"
+   ],
+   "answer": 0,
+   "tip": "It lowers the energy needed.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q36",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "What does an arrow mean in an equation?",
+   "choices": [
+    "Yields",
+    "Equals zero",
+    "Minus",
+    "Divided by"
+   ],
+   "answer": 0,
+   "tip": "Reactants to products.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q37",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "Why must equations be balanced?",
+   "choices": [
+    "Mass is conserved",
+    "Atoms are destroyed",
+    "Products look nicer",
+    "Energy is zero"
+   ],
+   "answer": 0,
+   "tip": "Same atoms on both sides.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q38",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "In 2H2O, how many hydrogen atoms are there?",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "tip": "Multiply.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q39",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "Which equation is balanced?",
+   "choices": [
+    "2H2 + O2 \u2192 2H2O",
+    "H2 + O2 \u2192 H2O",
+    "H2 + 2O2 \u2192 H2O",
+    "4H2 + O2 \u2192 H2O"
+   ],
+   "answer": 0,
+   "tip": "Count each side.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q40",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "In CH4 + 2O2 \u2192 CO2 + 2H2O, how many oxygen atoms are on each side?",
+   "choices": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "tip": "Count the products too.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q41",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "What is a material made by chemical processes from natural resources?",
+   "choices": [
+    "Synthetic",
+    "Natural only",
+    "Elementary",
+    "Organic soil"
+   ],
+   "answer": 0,
+   "tip": "Plastic is one.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q42",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "What is a long chain of repeating units?",
+   "choices": [
+    "Polymer",
+    "Ion",
+    "Isotope",
+    "Atom"
+   ],
+   "answer": 0,
+   "tip": "Poly means many.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q43",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "Which is a synthetic material?",
+   "choices": [
+    "Nylon",
+    "Cotton",
+    "Wool",
+    "Wood"
+   ],
+   "answer": 0,
+   "tip": "Made in factories.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q44",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "What natural resource are most plastics made from?",
+   "choices": [
+    "Petroleum",
+    "Sand",
+    "Iron ore",
+    "Seawater"
+   ],
+   "answer": 0,
+   "tip": "A fossil resource.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q45",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "Why is recycling plastic useful?",
+   "choices": [
+    "It saves resources and cuts waste",
+    "It creates new elements",
+    "It makes oil unlimited",
+    "It removes all pollution"
+   ],
+   "answer": 0,
+   "tip": "Think of the life cycle.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q46",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L1: Describing Motion and Force",
+   "difficulty": "easy",
+   "q": "What is a change in position compared with a reference point?",
+   "choices": [
+    "Motion",
+    "Mass",
+    "Density",
+    "Volume"
+   ],
+   "answer": 0,
+   "tip": "Something moved.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q47",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L1: Describing Motion and Force",
+   "difficulty": "easy",
+   "q": "What unit measures force?",
+   "choices": [
+    "Newton",
+    "Joule",
+    "Meter",
+    "Watt"
+   ],
+   "answer": 0,
+   "tip": "Named for a scientist.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q48",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L1: Describing Motion and Force",
+   "difficulty": "medium",
+   "q": "What is the combined force on an object called?",
+   "choices": [
+    "Net force",
+    "Friction",
+    "Weight",
+    "Inertia"
+   ],
+   "answer": 0,
+   "tip": "Add the forces.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q49",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L1: Describing Motion and Force",
+   "difficulty": "medium",
+   "q": "Forces of 8 N right and 3 N left act. What is the net force?",
+   "choices": [
+    "5 N right",
+    "11 N right",
+    "5 N left",
+    "3 N left"
+   ],
+   "answer": 0,
+   "tip": "Subtract opposite forces.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q50",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L1: Describing Motion and Force",
+   "difficulty": "hard",
+   "q": "What happens when forces are balanced?",
+   "choices": [
+    "Motion does not change",
+    "The object speeds up",
+    "The object turns",
+    "Mass changes"
+   ],
+   "answer": 0,
+   "tip": "Net force is zero.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q51",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L2: Speed, Velocity, and Acceleration",
+   "difficulty": "easy",
+   "q": "What is speed with direction?",
+   "choices": [
+    "Velocity",
+    "Mass",
+    "Force",
+    "Distance"
+   ],
+   "answer": 0,
+   "tip": "Like 5 m/s north.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q52",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L2: Speed, Velocity, and Acceleration",
+   "difficulty": "easy",
+   "q": "How is average speed found?",
+   "choices": [
+    "Distance divided by time",
+    "Time divided by distance",
+    "Distance times time",
+    "Mass times time"
+   ],
+   "answer": 0,
+   "tip": "Meters per second.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q53",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L2: Speed, Velocity, and Acceleration",
+   "difficulty": "medium",
+   "q": "A runner covers 100 m in 20 s. What is the average speed?",
+   "choices": [
+    "5 m/s",
+    "2 m/s",
+    "80 m/s",
+    "120 m/s"
+   ],
+   "answer": 0,
+   "tip": "Divide.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q54",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L2: Speed, Velocity, and Acceleration",
+   "difficulty": "medium",
+   "q": "What is the rate of change of velocity?",
+   "choices": [
+    "Acceleration",
+    "Speed",
+    "Momentum only",
+    "Friction"
+   ],
+   "answer": 0,
+   "tip": "Speeding, slowing or turning.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q55",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L2: Speed, Velocity, and Acceleration",
+   "difficulty": "hard",
+   "q": "A car goes from 0 to 20 m/s in 4 s. What is its acceleration?",
+   "choices": [
+    "5 m/s\u00b2",
+    "80 m/s\u00b2",
+    "24 m/s\u00b2",
+    "16 m/s\u00b2"
+   ],
+   "answer": 0,
+   "tip": "Change divided by time.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q56",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L3: Newton's Laws of Motion",
+   "difficulty": "easy",
+   "q": "Which law is also called the law of inertia?",
+   "choices": [
+    "First",
+    "Second",
+    "Third",
+    "Law of gravitation"
+   ],
+   "answer": 0,
+   "tip": "Objects keep doing what they do.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q57",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L3: Newton's Laws of Motion",
+   "difficulty": "easy",
+   "q": "Which formula shows the second law?",
+   "choices": [
+    "F = m \u00d7 a",
+    "F = m \u00f7 a",
+    "F = a \u00f7 m",
+    "F = m + a"
+   ],
+   "answer": 0,
+   "tip": "Force, mass, acceleration.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q58",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L3: Newton's Laws of Motion",
+   "difficulty": "medium",
+   "q": "What does the third law describe?",
+   "choices": [
+    "Equal and opposite forces",
+    "Only balanced forces on one object",
+    "Energy loss",
+    "Heat flow"
+   ],
+   "answer": 0,
+   "tip": "Action and reaction.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q59",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L3: Newton's Laws of Motion",
+   "difficulty": "medium",
+   "q": "What force gives a 2 kg object 3 m/s\u00b2 acceleration?",
+   "choices": [
+    "6 N",
+    "5 N",
+    "1.5 N",
+    "1 N"
+   ],
+   "answer": 0,
+   "tip": "Multiply.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q60",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L3: Newton's Laws of Motion",
+   "difficulty": "hard",
+   "q": "Why do you lurch forward when a bus stops?",
+   "choices": [
+    "Your body tends to keep moving",
+    "Gravity turns forward",
+    "The bus pushes you ahead",
+    "Your mass vanishes"
+   ],
+   "answer": 0,
+   "tip": "Inertia.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q61",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L4: Friction and Gravitational Interactions",
+   "difficulty": "easy",
+   "q": "Which force opposes sliding between surfaces?",
+   "choices": [
+    "Friction",
+    "Gravity",
+    "Magnetism",
+    "Lift"
+   ],
+   "answer": 0,
+   "tip": "Rub your hands.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q62",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L4: Friction and Gravitational Interactions",
+   "difficulty": "easy",
+   "q": "Which surface usually gives the least friction?",
+   "choices": [
+    "Ice",
+    "Carpet",
+    "Sandpaper",
+    "Gravel"
+   ],
+   "answer": 0,
+   "tip": "It is slippery.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q63",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L4: Friction and Gravitational Interactions",
+   "difficulty": "medium",
+   "q": "What happens to gravity between objects as distance increases?",
+   "choices": [
+    "It decreases",
+    "It increases",
+    "It stays the same",
+    "It doubles"
+   ],
+   "answer": 0,
+   "tip": "Farther is weaker.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q64",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L4: Friction and Gravitational Interactions",
+   "difficulty": "medium",
+   "q": "What affects the strength of gravity between objects?",
+   "choices": [
+    "Mass and distance",
+    "Color and shape",
+    "Temperature only",
+    "Speed of sound"
+   ],
+   "answer": 0,
+   "tip": "Two factors.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q65",
+   "unit": "2nd Trimester",
+   "module": "Topic (3): Forces and Motion",
+   "lesson": "L4: Friction and Gravitational Interactions",
+   "difficulty": "hard",
+   "q": "A skydiver stops speeding up. Why?",
+   "choices": [
+    "Air resistance balances gravity",
+    "Gravity switches off",
+    "Mass becomes zero",
+    "There is no air"
+   ],
+   "answer": 0,
+   "tip": "Terminal velocity.",
+   "svg": "light_observe"
+  },
+  {
+   "id": "g8_q66",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L1: Energy in Earth's Atmosphere",
+   "difficulty": "easy",
+   "q": "What is the main source of energy in the atmosphere?",
+   "choices": [
+    "The Sun",
+    "The Moon",
+    "Lightning",
+    "Volcanoes"
+   ],
+   "answer": 0,
+   "tip": "Daily light.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q67",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L1: Energy in Earth's Atmosphere",
+   "difficulty": "easy",
+   "q": "Which is a greenhouse gas?",
+   "choices": [
+    "Carbon dioxide",
+    "Nitrogen",
+    "Argon",
+    "Helium"
+   ],
+   "answer": 0,
+   "tip": "It traps heat.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q68",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L1: Energy in Earth's Atmosphere",
+   "difficulty": "medium",
+   "q": "How does heat move from the ground to air touching it?",
+   "choices": [
+    "Conduction",
+    "Radiation only",
+    "Reflection",
+    "Sound"
+   ],
+   "answer": 0,
+   "tip": "Direct contact.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q69",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L1: Energy in Earth's Atmosphere",
+   "difficulty": "medium",
+   "q": "What is the greenhouse effect?",
+   "choices": [
+    "Gases trapping heat",
+    "Plants making rain",
+    "Ozone making wind",
+    "Clouds making tides"
+   ],
+   "answer": 0,
+   "tip": "It warms Earth.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q70",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L1: Energy in Earth's Atmosphere",
+   "difficulty": "hard",
+   "q": "Why are the poles colder than the equator?",
+   "choices": [
+    "Sunlight strikes at a low angle",
+    "The poles are far from the Sun by millions of km",
+    "They have no air",
+    "The Moon shades them"
+   ],
+   "answer": 0,
+   "tip": "Energy is spread out.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q71",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L2: Patterns of Circulation in the Atmosphere",
+   "difficulty": "easy",
+   "q": "What is wind?",
+   "choices": [
+    "Moving air",
+    "Moving soil",
+    "Falling water",
+    "Heated rock"
+   ],
+   "answer": 0,
+   "tip": "You can feel it.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q72",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L2: Patterns of Circulation in the Atmosphere",
+   "difficulty": "easy",
+   "q": "Air generally flows from where?",
+   "choices": [
+    "High pressure to low pressure",
+    "Low pressure to high pressure",
+    "Cold space to ground",
+    "The ground to the Sun"
+   ],
+   "answer": 0,
+   "tip": "Pressure differences.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q73",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L2: Patterns of Circulation in the Atmosphere",
+   "difficulty": "medium",
+   "q": "What bends winds because Earth rotates?",
+   "choices": [
+    "Coriolis effect",
+    "Greenhouse effect",
+    "Doppler effect",
+    "Tidal effect"
+   ],
+   "answer": 0,
+   "tip": "Right in the north.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q74",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L2: Patterns of Circulation in the Atmosphere",
+   "difficulty": "medium",
+   "q": "What are fast high-altitude bands of wind?",
+   "choices": [
+    "Jet streams",
+    "Sea breezes",
+    "Gyres",
+    "Monsoon rains"
+   ],
+   "answer": 0,
+   "tip": "Planes use them.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q75",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L2: Patterns of Circulation in the Atmosphere",
+   "difficulty": "hard",
+   "q": "During the day, why does a sea breeze blow inland?",
+   "choices": [
+    "Land heats faster than water",
+    "Water heats faster than land",
+    "The Moon pulls air",
+    "Waves push all air"
+   ],
+   "answer": 0,
+   "tip": "Warm air over land rises.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q76",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L3: Patterns of Circulation in the Ocean",
+   "difficulty": "easy",
+   "q": "What mainly drives surface currents?",
+   "choices": [
+    "Winds",
+    "Earthquakes",
+    "Fish",
+    "Sunlight pushing water directly"
+   ],
+   "answer": 0,
+   "tip": "Moving air drags water.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q77",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L3: Patterns of Circulation in the Ocean",
+   "difficulty": "easy",
+   "q": "What is a large loop of ocean currents?",
+   "choices": [
+    "Gyre",
+    "Tide",
+    "Trench",
+    "Jet stream"
+   ],
+   "answer": 0,
+   "tip": "It circles a basin.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q78",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L3: Patterns of Circulation in the Ocean",
+   "difficulty": "medium",
+   "q": "What drives deep currents?",
+   "choices": [
+    "Differences in density",
+    "Surface boats",
+    "Moonlight",
+    "Clouds"
+   ],
+   "answer": 0,
+   "tip": "Temperature and salt.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q79",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L3: Patterns of Circulation in the Ocean",
+   "difficulty": "medium",
+   "q": "Which water is densest?",
+   "choices": [
+    "Cold and salty",
+    "Warm and fresh",
+    "Warm and salty",
+    "Cold and fresh"
+   ],
+   "answer": 0,
+   "tip": "It sinks.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q80",
+   "unit": "2nd Trimester",
+   "module": "Topic (7): Energy in the Atmosphere and Ocean",
+   "lesson": "L3: Patterns of Circulation in the Ocean",
+   "difficulty": "hard",
+   "q": "How does the Gulf Stream affect northwest Europe?",
+   "choices": [
+    "It makes the climate milder",
+    "It freezes it",
+    "It stops rainfall",
+    "It has no effect"
+   ],
+   "answer": 0,
+   "tip": "It carries warm water.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q81",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L1: Climate Factors",
+   "difficulty": "easy",
+   "q": "What is the long-term weather pattern of a region?",
+   "choices": [
+    "Climate",
+    "Weather",
+    "Forecast",
+    "Season"
+   ],
+   "answer": 0,
+   "tip": "Measured over decades.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q82",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L1: Climate Factors",
+   "difficulty": "easy",
+   "q": "What usually happens to temperature as altitude increases?",
+   "choices": [
+    "It decreases",
+    "It increases",
+    "It never changes",
+    "It doubles"
+   ],
+   "answer": 0,
+   "tip": "Mountain tops are cool.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q83",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L1: Climate Factors",
+   "difficulty": "medium",
+   "q": "Which factor strongly affects climate?",
+   "choices": [
+    "Latitude",
+    "Time zone",
+    "Country name",
+    "Map color"
+   ],
+   "answer": 0,
+   "tip": "Distance from the equator.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q84",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L1: Climate Factors",
+   "difficulty": "medium",
+   "q": "Why do coasts have milder temperatures?",
+   "choices": [
+    "Water heats and cools slowly",
+    "Water makes heat",
+    "Sand blocks the Sun",
+    "There is no wind"
+   ],
+   "answer": 0,
+   "tip": "The ocean moderates.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q85",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L1: Climate Factors",
+   "difficulty": "hard",
+   "q": "Why are many places on the leeward side of mountains dry?",
+   "choices": [
+    "Air loses moisture before crossing",
+    "Mountains make sand",
+    "The Sun is closer",
+    "There is no air there"
+   ],
+   "answer": 0,
+   "tip": "Rain shadow.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q86",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L2: Climate Change",
+   "difficulty": "easy",
+   "q": "Which human activity adds much carbon dioxide?",
+   "choices": [
+    "Burning fossil fuels",
+    "Planting trees",
+    "Using wind turbines",
+    "Walking"
+   ],
+   "answer": 0,
+   "tip": "Coal, oil and gas.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q87",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L2: Climate Change",
+   "difficulty": "easy",
+   "q": "What can ice cores tell scientists?",
+   "choices": [
+    "Past climate conditions",
+    "Tomorrow's news",
+    "Earth's core shape",
+    "The age of stars"
+   ],
+   "answer": 0,
+   "tip": "Trapped air bubbles.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q88",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L2: Climate Change",
+   "difficulty": "medium",
+   "q": "What is the recent rise in Earth's average temperature called?",
+   "choices": [
+    "Global warming",
+    "A season",
+    "A tide",
+    "Erosion"
+   ],
+   "answer": 0,
+   "tip": "A long-term trend.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q89",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L2: Climate Change",
+   "difficulty": "medium",
+   "q": "How does deforestation affect carbon dioxide?",
+   "choices": [
+    "Less is removed from the air",
+    "More oxygen is stored in rock",
+    "It has no effect",
+    "It removes all of it"
+   ],
+   "answer": 0,
+   "tip": "Trees absorb it.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q90",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L2: Climate Change",
+   "difficulty": "hard",
+   "q": "Why is one cold day not proof against warming?",
+   "choices": [
+    "Climate is a long-term trend",
+    "Cold days are not real",
+    "Thermometers never work",
+    "Weather and climate are identical"
+   ],
+   "answer": 0,
+   "tip": "Think decades.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q91",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L3: Effects of a Changing Climate",
+   "difficulty": "easy",
+   "q": "What happens to sea level as land ice melts?",
+   "choices": [
+    "It rises",
+    "It falls",
+    "It stays the same",
+    "It disappears"
+   ],
+   "answer": 0,
+   "tip": "Water enters the ocean.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q92",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L3: Effects of a Changing Climate",
+   "difficulty": "easy",
+   "q": "What may many species do as habitats warm?",
+   "choices": [
+    "Move toward the poles",
+    "Move into space",
+    "Stop needing food",
+    "Become rocks"
+   ],
+   "answer": 0,
+   "tip": "They seek cooler places.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q93",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L3: Effects of a Changing Climate",
+   "difficulty": "medium",
+   "q": "What else raises sea level?",
+   "choices": [
+    "Warm water expanding",
+    "Cold water boiling",
+    "Sand sinking in deserts",
+    "Less sunlight"
+   ],
+   "answer": 0,
+   "tip": "Thermal expansion.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q94",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L3: Effects of a Changing Climate",
+   "difficulty": "medium",
+   "q": "Which helps reduce future warming?",
+   "choices": [
+    "Using renewable energy",
+    "Burning more coal",
+    "Cutting forests",
+    "Wasting electricity"
+   ],
+   "answer": 0,
+   "tip": "Fewer emissions.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q95",
+   "unit": "3rd Trimester",
+   "module": "Topic (8): Climate",
+   "lesson": "L3: Effects of a Changing Climate",
+   "difficulty": "hard",
+   "q": "What can more carbon dioxide in seawater cause?",
+   "choices": [
+    "Ocean acidification",
+    "Stronger gravity",
+    "Fresher ocean",
+    "Fewer tides"
+   ],
+   "answer": 0,
+   "tip": "It harms shells.",
+   "svg": "weather_types"
+  },
+  {
+   "id": "g8_q96",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L1: Movement in Space",
+   "difficulty": "easy",
+   "q": "What is the path of one object around another?",
+   "choices": [
+    "Orbit",
+    "Axis",
+    "Rotation",
+    "Eclipse"
+   ],
+   "answer": 0,
+   "tip": "Planets follow it.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q97",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L1: Movement in Space",
+   "difficulty": "easy",
+   "q": "What is spinning on an axis called?",
+   "choices": [
+    "Rotation",
+    "Revolution",
+    "Orbit",
+    "Eclipse"
+   ],
+   "answer": 0,
+   "tip": "A top does it.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q98",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L1: Movement in Space",
+   "difficulty": "medium",
+   "q": "What is moving around another object called?",
+   "choices": [
+    "Revolution",
+    "Rotation",
+    "Tilt",
+    "Phase"
+   ],
+   "answer": 0,
+   "tip": "Earth does it yearly.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q99",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L1: Movement in Space",
+   "difficulty": "medium",
+   "q": "Which two things keep a planet in orbit?",
+   "choices": [
+    "Gravity and inertia",
+    "Friction and heat",
+    "Wind and light",
+    "Magnetism and sound"
+   ],
+   "answer": 0,
+   "tip": "A pull and forward motion.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q100",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L1: Movement in Space",
+   "difficulty": "hard",
+   "q": "What shape are planetary orbits?",
+   "choices": [
+    "Ellipses",
+    "Squares",
+    "Straight lines",
+    "Triangles"
+   ],
+   "answer": 0,
+   "tip": "Slightly stretched circles.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q101",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L2: Earth's Movement in Space",
+   "difficulty": "easy",
+   "q": "What causes day and night?",
+   "choices": [
+    "Earth's rotation",
+    "Earth's revolution",
+    "The Moon's phases",
+    "The Sun circling Earth"
+   ],
+   "answer": 0,
+   "tip": "24 hours.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q102",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L2: Earth's Movement in Space",
+   "difficulty": "easy",
+   "q": "What mainly causes seasons?",
+   "choices": [
+    "Tilt of Earth's axis",
+    "Changing distance from the Moon",
+    "Sunspots",
+    "Clouds"
+   ],
+   "answer": 0,
+   "tip": "About 23.5 degrees.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q103",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L2: Earth's Movement in Space",
+   "difficulty": "medium",
+   "q": "What is it when day and night are nearly equal?",
+   "choices": [
+    "Equinox",
+    "Solstice",
+    "Eclipse",
+    "New moon"
+   ],
+   "answer": 0,
+   "tip": "March and September.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q104",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L2: Earth's Movement in Space",
+   "difficulty": "medium",
+   "q": "When can a solar eclipse occur?",
+   "choices": [
+    "At new moon",
+    "At full moon",
+    "At first quarter",
+    "At any phase"
+   ],
+   "answer": 0,
+   "tip": "The Moon is between.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q105",
+   "unit": "3rd Trimester",
+   "module": "Topic (9): Earth-Sun-Moon System",
+   "lesson": "L2: Earth's Movement in Space",
+   "difficulty": "hard",
+   "q": "When can a lunar eclipse occur?",
+   "choices": [
+    "At full moon",
+    "At new moon",
+    "At third quarter",
+    "Every night"
+   ],
+   "answer": 0,
+   "tip": "Earth is between.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q106",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L1: Solar System Objects",
+   "difficulty": "easy",
+   "q": "What is at the center of our solar system?",
+   "choices": [
+    "The Sun",
+    "Earth",
+    "Jupiter",
+    "The Moon"
+   ],
+   "answer": 0,
+   "tip": "Planets orbit it.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q107",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L1: Solar System Objects",
+   "difficulty": "easy",
+   "q": "Which is a small icy body that can grow a tail?",
+   "choices": [
+    "Comet",
+    "Planet",
+    "Moon",
+    "Star"
+   ],
+   "answer": 0,
+   "tip": "Near the Sun.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q108",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L1: Solar System Objects",
+   "difficulty": "medium",
+   "q": "Which planet is the largest?",
+   "choices": [
+    "Jupiter",
+    "Saturn",
+    "Neptune",
+    "Earth"
+   ],
+   "answer": 0,
+   "tip": "A gas giant.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q109",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L1: Solar System Objects",
+   "difficulty": "medium",
+   "q": "What is a space rock that reaches the ground called?",
+   "choices": [
+    "Meteorite",
+    "Meteor",
+    "Comet",
+    "Asteroid belt"
+   ],
+   "answer": 0,
+   "tip": "It landed.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q110",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L1: Solar System Objects",
+   "difficulty": "hard",
+   "q": "Why does a comet's tail point away from the Sun?",
+   "choices": [
+    "The solar wind pushes it",
+    "Gravity of Earth pulls it",
+    "It has engines",
+    "The Moon repels it"
+   ],
+   "answer": 0,
+   "tip": "Particles stream outward.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q111",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L2: Learning About the Universe",
+   "difficulty": "easy",
+   "q": "What tool collects light from distant objects?",
+   "choices": [
+    "Telescope",
+    "Microscope",
+    "Barometer",
+    "Seismograph"
+   ],
+   "answer": 0,
+   "tip": "Astronomers use it.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q112",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L2: Learning About the Universe",
+   "difficulty": "easy",
+   "q": "What does a light-year measure?",
+   "choices": [
+    "Distance",
+    "Time",
+    "Mass",
+    "Brightness"
+   ],
+   "answer": 0,
+   "tip": "How far light goes.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q113",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L2: Learning About the Universe",
+   "difficulty": "medium",
+   "q": "Why put telescopes in space?",
+   "choices": [
+    "To avoid atmospheric blurring",
+    "To be next to stars",
+    "To avoid gravity's color",
+    "To make light"
+   ],
+   "answer": 0,
+   "tip": "Air distorts light.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q114",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L2: Learning About the Universe",
+   "difficulty": "medium",
+   "q": "What can a star's spectrum reveal?",
+   "choices": [
+    "Its composition",
+    "Its name",
+    "Its sound",
+    "Its soil"
+   ],
+   "answer": 0,
+   "tip": "Lines act as fingerprints.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q115",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L2: Learning About the Universe",
+   "difficulty": "hard",
+   "q": "When we see a star 100 light-years away, what do we see?",
+   "choices": [
+    "Light that left it 100 years ago",
+    "The star as it is today",
+    "Light from the future",
+    "Only reflected sunlight"
+   ],
+   "answer": 0,
+   "tip": "Light takes time.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q116",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L3: Stars",
+   "difficulty": "easy",
+   "q": "What powers a star like the Sun?",
+   "choices": [
+    "Nuclear fusion",
+    "Burning coal",
+    "Friction",
+    "Chemical batteries"
+   ],
+   "answer": 0,
+   "tip": "Hydrogen joins.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q117",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L3: Stars",
+   "difficulty": "easy",
+   "q": "Which color star is hottest?",
+   "choices": [
+    "Blue",
+    "Red",
+    "Orange",
+    "Yellow"
+   ],
+   "answer": 0,
+   "tip": "Opposite of tap colors.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q118",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L3: Stars",
+   "difficulty": "medium",
+   "q": "Where do stars form?",
+   "choices": [
+    "In nebulas",
+    "In comets",
+    "On planets",
+    "In asteroid belts"
+   ],
+   "answer": 0,
+   "tip": "Clouds of gas and dust.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q119",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L3: Stars",
+   "difficulty": "medium",
+   "q": "What will the Sun eventually become after its red giant stage?",
+   "choices": [
+    "A white dwarf",
+    "A black hole",
+    "A planet",
+    "A comet"
+   ],
+   "answer": 0,
+   "tip": "A small hot core.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q120",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L3: Stars",
+   "difficulty": "hard",
+   "q": "What can a very massive star leave after a supernova?",
+   "choices": [
+    "A black hole or neutron star",
+    "A rocky planet only",
+    "A comet",
+    "A moon"
+   ],
+   "answer": 0,
+   "tip": "Extreme gravity.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q121",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L4: Galaxies",
+   "difficulty": "easy",
+   "q": "What is a huge group of stars, gas and dust?",
+   "choices": [
+    "Galaxy",
+    "Constellation",
+    "Solar system",
+    "Nebula only"
+   ],
+   "answer": 0,
+   "tip": "Billions of stars.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q122",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L4: Galaxies",
+   "difficulty": "easy",
+   "q": "What is our galaxy called?",
+   "choices": [
+    "Milky Way",
+    "Andromeda",
+    "Orion",
+    "Halley"
+   ],
+   "answer": 0,
+   "tip": "A hazy band at night.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q123",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L4: Galaxies",
+   "difficulty": "medium",
+   "q": "What shape is our galaxy?",
+   "choices": [
+    "Spiral",
+    "Square",
+    "Cube",
+    "Triangle"
+   ],
+   "answer": 0,
+   "tip": "It has arms.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q124",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L4: Galaxies",
+   "difficulty": "medium",
+   "q": "What do most distant galaxies show?",
+   "choices": [
+    "They are moving away",
+    "They are all approaching",
+    "They never move",
+    "They orbit Earth"
+   ],
+   "answer": 0,
+   "tip": "Redshift.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q125",
+   "unit": "3rd Trimester",
+   "module": "Topic (10): Solar System and the Universe",
+   "lesson": "L4: Galaxies",
+   "difficulty": "hard",
+   "q": "What does galaxy redshift support?",
+   "choices": [
+    "An expanding universe",
+    "A shrinking Sun",
+    "A flat Earth",
+    "A still universe"
+   ],
+   "answer": 0,
+   "tip": "Related to the Big Bang.",
+   "svg": "sky_observe"
+  },
+  {
+   "id": "g8_q126",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What do we use our senses to make?",
+   "choices": [
+    "Observations",
+    "Laws",
+    "Theories",
+    "Controls"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q127",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which tool measures temperature?",
+   "choices": [
+    "Thermometer",
+    "Balance",
+    "Ruler",
+    "Stopwatch"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q128",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What is the SI base unit of length?",
+   "choices": [
+    "Meter",
+    "Gram",
+    "Liter",
+    "Second"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q129",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "Which tool measures liquid volume?",
+   "choices": [
+    "Graduated cylinder",
+    "Balance",
+    "Compass",
+    "Thermometer"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q130",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "easy",
+   "q": "What should you wear to protect your eyes?",
+   "choices": [
+    "Safety goggles",
+    "Sandals",
+    "Headphones",
+    "A hat"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q131",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What is a variable?",
+   "choices": [
+    "A factor that can change",
+    "A fixed law",
+    "A final answer",
+    "A lab tool"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q132",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What are constants in an experiment?",
+   "choices": [
+    "Factors kept the same",
+    "Factors changed on purpose",
+    "Measured outcomes",
+    "Errors"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q133",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "Which is a qualitative observation?",
+   "choices": [
+    "The liquid is blue",
+    "The liquid is 20 mL",
+    "The mass is 5 g",
+    "It took 8 s"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q134",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "What does a conclusion do?",
+   "choices": [
+    "States what the evidence shows",
+    "Lists materials",
+    "Asks the first question",
+    "Names the tools"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q135",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "medium",
+   "q": "How do you find the mean of values?",
+   "choices": [
+    "Add them and divide by their number",
+    "Pick the largest",
+    "Pick the middle one",
+    "Subtract smallest from largest"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q136",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "What is the mean of 4, 6 and 11?",
+   "choices": [
+    "7",
+    "6",
+    "21",
+    "11"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q137",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "On which axis is the independent variable usually graphed?",
+   "choices": [
+    "Horizontal",
+    "Vertical",
+    "Neither",
+    "In the title"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q138",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "What can a scientific model do?",
+   "choices": [
+    "Represent something hard to study directly",
+    "Replace all evidence",
+    "Never be changed",
+    "Prove every idea"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q139",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "One result is far from all the others. What should you do?",
+   "choices": [
+    "Record it and investigate",
+    "Erase it silently",
+    "Copy it to all trials",
+    "Stop using data"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q140",
+   "unit": "1st Trimester",
+   "module": "Scientific Method",
+   "lesson": "Scientific Method",
+   "difficulty": "hard",
+   "q": "Two things rise together. What does this alone show?",
+   "choices": [
+    "They are correlated",
+    "One surely causes the other",
+    "Neither was measured",
+    "They are identical"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q141",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "What is the center of an atom called?",
+   "choices": [
+    "Nucleus",
+    "Shell",
+    "Cloud",
+    "Bond"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q142",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "Which particle has a negative charge?",
+   "choices": [
+    "Electron",
+    "Proton",
+    "Neutron",
+    "Nucleus"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q143",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "What is the smallest unit of an element?",
+   "choices": [
+    "Atom",
+    "Cell",
+    "Mixture",
+    "Compound"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q144",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "Which scientist proposed an early atomic theory around 1800?",
+   "choices": [
+    "Dalton",
+    "Darwin",
+    "Mendel",
+    "Pasteur"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q145",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "easy",
+   "q": "Which particle is far lighter than the others?",
+   "choices": [
+    "Electron",
+    "Proton",
+    "Neutron",
+    "Nucleus"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q146",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "Who discovered the electron?",
+   "choices": [
+    "Thomson",
+    "Dalton",
+    "Bohr",
+    "Newton"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q147",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "Whose gold foil experiment revealed the nucleus?",
+   "choices": [
+    "Rutherford",
+    "Thomson",
+    "Dalton",
+    "Mendeleev"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q148",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "Who proposed electrons in specific energy levels?",
+   "choices": [
+    "Bohr",
+    "Darwin",
+    "Dalton",
+    "Hooke"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q149",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "What are isotopes?",
+   "choices": [
+    "Atoms of one element with different neutron numbers",
+    "Atoms with different proton numbers",
+    "Charged molecules",
+    "Two bonded atoms"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q150",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "medium",
+   "q": "A neutral atom has 11 protons. How many electrons?",
+   "choices": [
+    "11",
+    "0",
+    "22",
+    "12"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q151",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "An atom has mass number 23 and 11 protons. How many neutrons?",
+   "choices": [
+    "12",
+    "11",
+    "23",
+    "34"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q152",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "What did most particles do in the gold foil experiment?",
+   "choices": [
+    "Passed straight through",
+    "Bounced straight back",
+    "Stuck to the foil",
+    "Vanished"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q153",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "What does that result suggest?",
+   "choices": [
+    "An atom is mostly empty space",
+    "Atoms are solid balls",
+    "Gold has no nucleus",
+    "Electrons are positive"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q154",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "An ion has 12 protons and 10 electrons. What is its charge?",
+   "choices": [
+    "2+",
+    "2\u2212",
+    "10+",
+    "22+"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q155",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L1: Atomic Theory",
+   "difficulty": "hard",
+   "q": "Carbon-12 and carbon-14 differ in the number of what?",
+   "choices": [
+    "Neutrons",
+    "Protons",
+    "Electrons in a neutral atom",
+    "Elements"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q156",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "Who is known for an early periodic table?",
+   "choices": [
+    "Mendeleev",
+    "Newton",
+    "Darwin",
+    "Galileo"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q157",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "What is the symbol for sodium?",
+   "choices": [
+    "Na",
+    "So",
+    "S",
+    "Sd"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q158",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "What is the symbol for iron?",
+   "choices": [
+    "Fe",
+    "Ir",
+    "I",
+    "In"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q159",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "Where are most metals on the table?",
+   "choices": [
+    "Left and middle",
+    "Far right only",
+    "Top right only",
+    "Nowhere"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q160",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "easy",
+   "q": "What is the first element?",
+   "choices": [
+    "Hydrogen",
+    "Helium",
+    "Oxygen",
+    "Carbon"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q161",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "What are Group 17 elements called?",
+   "choices": [
+    "Halogens",
+    "Noble gases",
+    "Alkali metals",
+    "Transition metals"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q162",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "What are Group 1 metals called?",
+   "choices": [
+    "Alkali metals",
+    "Halogens",
+    "Noble gases",
+    "Metalloids"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q163",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "Which is a metalloid?",
+   "choices": [
+    "Silicon",
+    "Sodium",
+    "Neon",
+    "Copper"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q164",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "Which is a property of most metals?",
+   "choices": [
+    "Malleable",
+    "Brittle",
+    "Poor conductor",
+    "Gas at room temperature"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q165",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "medium",
+   "q": "Which is a nonmetal?",
+   "choices": [
+    "Sulfur",
+    "Zinc",
+    "Calcium",
+    "Aluminum"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q166",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "Which element is most reactive?",
+   "choices": [
+    "Potassium",
+    "Neon",
+    "Gold",
+    "Argon"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q167",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "What did Mendeleev leave gaps for?",
+   "choices": [
+    "Undiscovered elements",
+    "Compounds",
+    "Mixtures",
+    "Isotopes only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q168",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "An element is in Period 3. How many occupied electron shells does its neutral atom have?",
+   "choices": [
+    "3",
+    "1",
+    "8",
+    "18"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q169",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "How many valence electrons does a Group 17 atom have?",
+   "choices": [
+    "7",
+    "1",
+    "17",
+    "8"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q170",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L2: The Periodic Table",
+   "difficulty": "hard",
+   "q": "Which element behaves most like magnesium?",
+   "choices": [
+    "Calcium",
+    "Sodium",
+    "Chlorine",
+    "Neon"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q171",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "What holds atoms together in a compound?",
+   "choices": [
+    "Chemical bonds",
+    "Gravity",
+    "Friction",
+    "Air pressure"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q172",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "What is the outermost electron level's content called?",
+   "choices": [
+    "Valence electrons",
+    "Protons",
+    "Isotopes",
+    "Neutrons"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q173",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "How many valence electrons does carbon have?",
+   "choices": [
+    "4",
+    "2",
+    "6",
+    "12"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q174",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "How many valence electrons does oxygen have?",
+   "choices": [
+    "6",
+    "2",
+    "8",
+    "16"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q175",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "easy",
+   "q": "Which group already has full outer levels?",
+   "choices": [
+    "Noble gases",
+    "Halogens",
+    "Alkali metals",
+    "Group 16"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q176",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "What do sodium atoms tend to do?",
+   "choices": [
+    "Lose one electron",
+    "Gain one electron",
+    "Gain seven protons",
+    "Lose a neutron"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q177",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "What do chlorine atoms tend to do?",
+   "choices": [
+    "Gain one electron",
+    "Lose seven protons",
+    "Lose one proton",
+    "Gain a neutron"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q178",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "How many dots are in nitrogen's electron dot diagram?",
+   "choices": [
+    "5",
+    "7",
+    "3",
+    "14"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q179",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "How many valence electrons does helium have?",
+   "choices": [
+    "2",
+    "8",
+    "4",
+    "0"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q180",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "medium",
+   "q": "What do atoms often achieve by bonding?",
+   "choices": [
+    "A more stable arrangement",
+    "A new nucleus",
+    "Less matter",
+    "More protons"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q181",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "How many electrons does magnesium tend to lose?",
+   "choices": [
+    "2",
+    "1",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q182",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "How many more electrons does oxygen need for an octet?",
+   "choices": [
+    "2",
+    "6",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q183",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "Which pair most likely forms an ionic compound?",
+   "choices": [
+    "Potassium and fluorine",
+    "Carbon and oxygen",
+    "Neon and argon",
+    "Hydrogen and hydrogen"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q184",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "What is the formula for magnesium chloride?",
+   "choices": [
+    "MgCl2",
+    "MgCl",
+    "Mg2Cl",
+    "Mg2Cl3"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q185",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L3: Bonding and the Periodic Table",
+   "difficulty": "hard",
+   "q": "Why are halogens very reactive?",
+   "choices": [
+    "They need just one electron for an octet",
+    "Their outer levels are full",
+    "They have no protons",
+    "They are all metals"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q186",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "What is a neutral group of covalently bonded atoms?",
+   "choices": [
+    "Molecule",
+    "Ion",
+    "Isotope",
+    "Nucleus"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q187",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "What is the charge of an atom that loses an electron?",
+   "choices": [
+    "Positive",
+    "Negative",
+    "Neutral",
+    "None possible"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q188",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "What is the charge of an atom that gains an electron?",
+   "choices": [
+    "Negative",
+    "Positive",
+    "Neutral",
+    "Double positive"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q189",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "Which substance is covalently bonded?",
+   "choices": [
+    "Water",
+    "Table salt",
+    "Potassium iodide",
+    "Sodium fluoride"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q190",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "easy",
+   "q": "Which bond holds copper atoms together?",
+   "choices": [
+    "Metallic",
+    "Ionic",
+    "Covalent",
+    "None"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q191",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "How many electron pairs are shared in a double bond?",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q192",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "Which molecule has a triple bond?",
+   "choices": [
+    "N2",
+    "H2",
+    "Cl2",
+    "O2"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q193",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "What do ionic compounds usually form?",
+   "choices": [
+    "Crystals",
+    "Single molecules",
+    "Gases",
+    "Liquids at room temperature"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q194",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "When do ionic compounds conduct electricity well?",
+   "choices": [
+    "When melted or dissolved",
+    "As dry solids",
+    "Never",
+    "Only when frozen"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q195",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "medium",
+   "q": "What is a polar bond?",
+   "choices": [
+    "Electrons shared unequally",
+    "Electrons shared equally",
+    "A bond between ions only",
+    "A bond with no electrons"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q196",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "Why do ionic compounds usually have high melting points?",
+   "choices": [
+    "Attractions between ions are strong",
+    "They have no bonds",
+    "Their atoms are very light",
+    "They are gases"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q197",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "Why can metals be hammered into shape?",
+   "choices": [
+    "Ions can slide within the electron sea",
+    "Their bonds are all rigid pairs",
+    "They have no electrons",
+    "They are molecules"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q198",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "Which molecule is nonpolar?",
+   "choices": [
+    "H2",
+    "H2O",
+    "HF",
+    "NH3"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q199",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "Why is water a polar molecule?",
+   "choices": [
+    "It is bent and oxygen pulls electrons more",
+    "It is straight and shares equally",
+    "It is an ion",
+    "It has a triple bond"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q200",
+   "unit": "1st Trimester",
+   "module": "Topic (1): Atoms and the Periodic Table",
+   "lesson": "L4: Types of Bonds",
+   "difficulty": "hard",
+   "q": "A solid melts easily and does not conduct. It is most likely what?",
+   "choices": [
+    "Molecular covalent",
+    "Ionic",
+    "Metallic",
+    "A pure metal"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q201",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "In salt water, what is the solute?",
+   "choices": [
+    "Salt",
+    "Water",
+    "The glass",
+    "The air"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q202",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "What is often called the universal solvent?",
+   "choices": [
+    "Water",
+    "Oil",
+    "Sand",
+    "Iron"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q203",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "Which is a heterogeneous mixture?",
+   "choices": [
+    "Sand and gravel",
+    "Salt water",
+    "Clean air",
+    "Vinegar"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q204",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "What does a pH of 7 mean?",
+   "choices": [
+    "Neutral",
+    "Acidic",
+    "Basic",
+    "Saturated"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q205",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "easy",
+   "q": "Which method separates solids from liquids?",
+   "choices": [
+    "Filtration",
+    "Melting the filter",
+    "Magnetism only",
+    "Counting"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q206",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What is a solution with little solute?",
+   "choices": [
+    "Dilute",
+    "Concentrated",
+    "Saturated",
+    "Solid"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q207",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What is a solution with a lot of solute?",
+   "choices": [
+    "Concentrated",
+    "Dilute",
+    "Pure",
+    "Neutral"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q208",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "How is distillation able to separate liquids?",
+   "choices": [
+    "Different boiling points",
+    "Different colors",
+    "Magnetism",
+    "Different shapes"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q209",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What color does acid turn blue litmus?",
+   "choices": [
+    "Red",
+    "Blue",
+    "Green",
+    "White"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q210",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "medium",
+   "q": "What is an alloy?",
+   "choices": [
+    "A solid solution containing a metal",
+    "A pure element",
+    "A gas compound",
+    "An acid"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q211",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "How does adding salt change water's freezing point?",
+   "choices": [
+    "It lowers it",
+    "It raises it",
+    "No change",
+    "It removes it"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q212",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "How does heating a liquid usually affect a dissolved gas?",
+   "choices": [
+    "Less gas stays dissolved",
+    "More gas dissolves",
+    "No change",
+    "The gas turns solid"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q213",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "10 g of salt is dissolved in 90 g of water. What percent of the mass is salt?",
+   "choices": [
+    "10%",
+    "11%",
+    "90%",
+    "9%"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q214",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "What happens to an acid's pH when you add water?",
+   "choices": [
+    "It moves up toward 7",
+    "It moves down toward 0",
+    "It jumps to 14",
+    "It stays exactly the same"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q215",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L1: Mixtures and Solutions",
+   "difficulty": "hard",
+   "q": "Which pH is the most strongly basic?",
+   "choices": [
+    "13",
+    "8",
+    "7",
+    "1"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q216",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "What is a solid formed from mixed solutions?",
+   "choices": [
+    "Precipitate",
+    "Solvent",
+    "Reactant gas",
+    "Catalyst"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q217",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "What kind of reaction releases heat?",
+   "choices": [
+    "Exothermic",
+    "Endothermic",
+    "Physical",
+    "Reversible only"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q218",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "What is rusting iron an example of?",
+   "choices": [
+    "Chemical change",
+    "Physical change",
+    "Melting",
+    "Dissolving"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q219",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "In a reaction, what happens to atoms?",
+   "choices": [
+    "They rearrange",
+    "They are destroyed",
+    "They are created",
+    "They turn to energy"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q220",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "easy",
+   "q": "Which is a chemical change?",
+   "choices": [
+    "Milk souring",
+    "Water freezing",
+    "Glass breaking",
+    "Chalk being crushed"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q221",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What is the energy needed to start a reaction?",
+   "choices": [
+    "Activation energy",
+    "Nuclear energy",
+    "Elastic energy",
+    "Sound energy"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q222",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What usually happens to reaction rate when temperature rises?",
+   "choices": [
+    "It increases",
+    "It decreases",
+    "It becomes zero",
+    "It never changes"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q223",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What are biological catalysts called?",
+   "choices": [
+    "Enzymes",
+    "Ions",
+    "Isotopes",
+    "Alloys"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q224",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "Why does a powder react faster than a lump?",
+   "choices": [
+    "It has more surface area",
+    "It has more mass",
+    "It has new atoms",
+    "It is colder"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q225",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "medium",
+   "q": "What does an inhibitor do?",
+   "choices": [
+    "Slows a reaction",
+    "Speeds it up",
+    "Adds energy",
+    "Creates mass"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q226",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "How does higher reactant concentration often affect rate?",
+   "choices": [
+    "Collisions happen more often",
+    "Particles stop colliding",
+    "Atoms get larger",
+    "Mass is lost"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q227",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "An open beaker fizzes and loses mass. Why?",
+   "choices": [
+    "A gas escaped",
+    "Atoms were destroyed",
+    "Liquid became lighter atoms",
+    "The balance made new matter"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q228",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "In an exothermic reaction, products have what compared with reactants?",
+   "choices": [
+    "Less stored energy",
+    "More stored energy",
+    "More atoms",
+    "Less mass in a closed system by half"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q229",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "Which is NOT enough alone to prove a chemical change?",
+   "choices": [
+    "Bubbles from boiling",
+    "A new substance with new properties",
+    "A precipitate from two solutions",
+    "Ash from burning"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q230",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L2: Chemical Change",
+   "difficulty": "hard",
+   "q": "24 g of magnesium joins 16 g of oxygen completely. What mass forms?",
+   "choices": [
+    "40 g",
+    "8 g",
+    "24 g",
+    "384 g"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q231",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "What shows a reaction using symbols and formulas?",
+   "choices": [
+    "Chemical equation",
+    "Food web",
+    "Dot plot",
+    "Map key"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q232",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "Where are reactants written?",
+   "choices": [
+    "Left of the arrow",
+    "Right of the arrow",
+    "Below the equation",
+    "In the subscripts"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q233",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "What does a subscript show?",
+   "choices": [
+    "Number of atoms in a formula unit",
+    "Temperature",
+    "Reaction speed",
+    "Mass in grams"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q234",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "What is a number placed in front of a formula?",
+   "choices": [
+    "Coefficient",
+    "Subscript",
+    "Charge",
+    "Index fossil"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q235",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "easy",
+   "q": "How many oxygen atoms are in CO2?",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q236",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "What reaction type joins substances into one?",
+   "choices": [
+    "Synthesis",
+    "Decomposition",
+    "Replacement",
+    "Melting"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q237",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "What type breaks a compound into simpler substances?",
+   "choices": [
+    "Decomposition",
+    "Synthesis",
+    "Combustion",
+    "Dissolving"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q238",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "What may you change to balance an equation?",
+   "choices": [
+    "Coefficients",
+    "Subscripts",
+    "Element symbols",
+    "The products formed"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q239",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "How many atoms are in one unit of H2SO4?",
+   "choices": [
+    "7",
+    "6",
+    "3",
+    "8"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q240",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "medium",
+   "q": "How many oxygen atoms are in 3H2O?",
+   "choices": [
+    "3",
+    "1",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q241",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "Balance: N2 + _H2 \u2192 2NH3",
+   "choices": [
+    "3",
+    "2",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q242",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "Balance: _Na + Cl2 \u2192 2NaCl",
+   "choices": [
+    "2",
+    "1",
+    "4",
+    "3"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q243",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "Balance: CH4 + _O2 \u2192 CO2 + 2H2O",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q244",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "Which type is Zn + 2HCl \u2192 ZnCl2 + H2?",
+   "choices": [
+    "Replacement",
+    "Synthesis",
+    "Decomposition",
+    "Physical change"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q245",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L3: Modeling Chemical Reactions",
+   "difficulty": "hard",
+   "q": "How many oxygen atoms are in Ca(OH)2?",
+   "choices": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q246",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "Which is a natural material?",
+   "choices": [
+    "Cotton",
+    "Nylon",
+    "Polyester",
+    "PVC"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q247",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "What are the small units that make a polymer?",
+   "choices": [
+    "Monomers",
+    "Isotopes",
+    "Ions",
+    "Nuclei"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q248",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "Which is a natural polymer?",
+   "choices": [
+    "Cellulose",
+    "Nylon",
+    "Polyethylene",
+    "Steel"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q249",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "What is glass mainly made from?",
+   "choices": [
+    "Sand",
+    "Petroleum",
+    "Cotton",
+    "Salt water"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q250",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "easy",
+   "q": "From what ore is aluminum mainly obtained?",
+   "choices": [
+    "Bauxite",
+    "Hematite",
+    "Coal",
+    "Limestone"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q251",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "Which alloy is mostly iron with some carbon?",
+   "choices": [
+    "Steel",
+    "Bronze",
+    "Brass",
+    "Solder"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q252",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "Which two metals make bronze?",
+   "choices": [
+    "Copper and tin",
+    "Iron and gold",
+    "Zinc and silver",
+    "Lead and iron"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q253",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "What is a composite material?",
+   "choices": [
+    "Two or more materials combined for better properties",
+    "A single element",
+    "Any pure compound",
+    "A kind of gas"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q254",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "Why is polyester used in clothing?",
+   "choices": [
+    "It is durable",
+    "It is a metal",
+    "It dissolves in rain",
+    "It conducts well"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q255",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "medium",
+   "q": "Which is a ceramic?",
+   "choices": [
+    "Porcelain",
+    "Rubber band",
+    "Copper wire",
+    "Wool"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q256",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "What is a drawback of many plastics?",
+   "choices": [
+    "They break down very slowly",
+    "They rust quickly",
+    "They cannot be shaped",
+    "They are very heavy metals"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q257",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "What does a product's life cycle cover?",
+   "choices": [
+    "Raw materials through disposal",
+    "Only its sale",
+    "Only its color",
+    "Only its packaging"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q258",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "Why add chromium to steel?",
+   "choices": [
+    "To resist rust",
+    "To make it dissolve",
+    "To make it burn",
+    "To turn it into plastic"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q259",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "Why is fiberglass useful for boats?",
+   "choices": [
+    "It is strong and light",
+    "It is heavy and brittle",
+    "It dissolves in water",
+    "It is a pure element"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  },
+  {
+   "id": "g8_q260",
+   "unit": "1st Trimester",
+   "module": "Topic (2): Chemical Reactions",
+   "lesson": "L4: Producing Useful Materials",
+   "difficulty": "hard",
+   "q": "Why does recycling aluminum make sense?",
+   "choices": [
+    "It uses far less energy than mining new metal",
+    "It creates new ore",
+    "It needs no energy",
+    "It changes aluminum into gold"
+   ],
+   "answer": 0,
+   "tip": "Think back to the key ideas in this lesson.",
+   "svg": "sci_method"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevate Science Grade 8 Portal</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg2: #111827;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --accent2: #22c55e;
+      --accent3: #f59e0b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { background: linear-gradient(180deg, var(--bg), var(--bg2)); color: var(--text); min-height: 100vh; padding: 2rem 1rem 3rem; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; }
+    .badge { display: inline-block; padding: 0.3rem 0.9rem; border-radius: 999px; background: rgba(56,189,248,0.14); border: 1px solid rgba(56,189,248,0.4); color: var(--accent); font-weight: 700; font-size: 0.85rem; margin-bottom: 0.75rem; }
+    header h1 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); margin-bottom: 0.5rem; color: var(--text); }
+    header p { color: var(--muted); font-size: 1.05rem; max-width: 680px; margin: 0 auto; }
+    .stats-row { display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; margin: 1.5rem 0 0; }
+    .stat-pill { background: var(--card); border: 1px solid var(--border); padding: 0.55rem 1.1rem; border-radius: 12px; font-size: 0.9rem; font-weight: 700; color: #e2e8f0; }
+    .stat-pill span { color: var(--accent); }
+    .actions { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 1.75rem 0; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.9rem 1.5rem; border-radius: 12px;
+      text-decoration: none; font-weight: 800; font-size: 0.98rem; transition: transform .15s, opacity .15s; border: none; cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 0.95; }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-quiz { background: var(--accent3); color: #0f172a; }
+    .btn-game { background: var(--accent2); color: #0f172a; }
+    .search-bar { max-width: 480px; margin: 0 auto 2rem; }
+    .search-bar input {
+      width: 100%; padding: 0.85rem 1.1rem; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); font-size: 0.95rem; outline: none;
+    }
+    .search-bar input:focus { border-color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.25rem; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.35rem;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+      display: flex; flex-direction: column;
+    }
+    .card-header {
+      padding-bottom: 0.85rem; margin-bottom: 0.95rem; border-bottom: 1px solid var(--border);
+    }
+    .card h2 { font-size: 1.22rem; color: var(--accent); margin-bottom: 0.65rem; }
+    .trimester-actions {
+      display: flex; flex-wrap: wrap; gap: 0.45rem;
+    }
+    .tri-btn {
+      font-size: 0.78rem; font-weight: 800; padding: 0.42rem 0.75rem; border-radius: 8px;
+      text-decoration: none; display: inline-flex; align-items: center; gap: 0.3rem;
+      transition: transform .12s, filter .12s;
+    }
+    .tri-btn:hover { transform: translateY(-1px); filter: brightness(1.12); }
+    .tri-p { background: rgba(56,189,248,0.18); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
+    .tri-q { background: rgba(245,158,11,0.18); color: #fcd34d; border: 1px solid rgba(245,158,11,0.4); }
+    .tri-g { background: rgba(34,197,94,0.18); color: #86efac; border: 1px solid rgba(34,197,94,0.4); }
+    .module { margin-bottom: 1rem; }
+    .module:last-child { margin-bottom: 0; }
+    .module h3 { font-size: 0.95rem; color: #e2e8f0; margin-bottom: 0.4rem; }
+    .module ul { list-style: none; }
+    .lesson-row {
+      display: flex; align-items: center; justify-content: space-between; gap: 0.5rem;
+      padding: 0.45rem 0.6rem; border-radius: 8px; margin: 0.2rem 0; background: rgba(15,23,42,0.45);
+    }
+    .lesson-name { font-size: 0.88rem; color: #f1f5f9; }
+    .lesson-links { display: flex; gap: 0.35rem; flex-shrink: 0; }
+    .mini-link {
+      font-size: 0.72rem; font-weight: 700; padding: 0.22rem 0.5rem; border-radius: 6px; text-decoration: none;
+    }
+    .mini-p { background: rgba(56,189,248,0.2); color: #7dd3fc; }
+    .mini-q { background: rgba(245,158,11,0.2); color: #fcd34d; }
+    .mini-g { background: rgba(34,197,94,0.2); color: #86efac; }
+    .mini-link:hover { filter: brightness(1.2); }
+    footer { text-align: center; margin-top: 2.5rem; color: var(--muted); font-size: 0.86rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Savvas · Elevate Science Grade 8</div>
+      <h1>Elevate Science Grade 8 Portal</h1>
+      <p>Interactive Practice &amp; Quiz sets (Easy, Medium &amp; Hard) with illustrated diagrams, plus the Chutes &amp; Ladders classroom board game — by lesson, by trimester, or all mixed.</p>
+      <div class="stats-row" id="stats-row">
+        <div class="stat-pill"><span>3</span> Trimesters</div>
+        <div class="stat-pill"><span>7</span> Topics</div>
+        <div class="stat-pill"><span id="lesson-count">25</span> Lessons</div>
+        <div class="stat-pill"><span id="question-count">260</span> Questions</div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="practice-quiz.html?mode=practice">Start Practice (All Mixed)</a>
+        <a class="btn btn-quiz" href="practice-quiz.html?mode=quiz">Start Quiz (All Mixed)</a>
+        <a class="btn btn-game" href="chutes-and-ladders.html">Play Chutes &amp; Ladders (All)</a>
+      </div>
+    </header>
+
+    <div class="search-bar">
+      <input type="search" id="searchInput" placeholder="Search any trimester, topic, or lesson..." />
+    </div>
+
+    <div id="curriculum-grid" class="grid"></div>
+    <footer>Select any <strong>Trimester button</strong> for a full-trimester session, or any lesson's <strong>P</strong> (Practice), <strong>Q</strong> (Quiz), or <strong>G</strong> (Game) badge to launch immediately.</footer>
+  </div>
+
+  <script>
+    const defaultCurriculum = {"1st Trimester": {"Scientific Method": ["Scientific Method"], "Topic (1): Atoms and the Periodic Table": ["L1: Atomic Theory", "L2: The Periodic Table", "L3: Bonding and the Periodic Table", "L4: Types of Bonds"], "Topic (2): Chemical Reactions": ["L1: Mixtures and Solutions", "L2: Chemical Change", "L3: Modeling Chemical Reactions", "L4: Producing Useful Materials"]}, "2nd Trimester": {"Topic (3): Forces and Motion": ["L1: Describing Motion and Force", "L2: Speed, Velocity, and Acceleration", "L3: Newton's Laws of Motion", "L4: Friction and Gravitational Interactions"], "Topic (7): Energy in the Atmosphere and Ocean": ["L1: Energy in Earth's Atmosphere", "L2: Patterns of Circulation in the Atmosphere", "L3: Patterns of Circulation in the Ocean"]}, "3rd Trimester": {"Topic (8): Climate": ["L1: Climate Factors", "L2: Climate Change", "L3: Effects of a Changing Climate"], "Topic (9): Earth-Sun-Moon System": ["L1: Movement in Space", "L2: Earth's Movement in Space"], "Topic (10): Solar System and the Universe": ["L1: Solar System Objects", "L2: Learning About the Universe", "L3: Stars", "L4: Galaxies"]}};
+
+    let unitsData = defaultCurriculum;
+
+    function renderGrid(filter = "") {
+      const grid = document.getElementById("curriculum-grid");
+      grid.innerHTML = "";
+      const q = filter.trim().toLowerCase();
+      Object.entries(unitsData).forEach(([unitName, mods]) => {
+        let modHtml = "";
+        Object.entries(mods).forEach(([modName, lessons]) => {
+          const matched = Array.from(lessons).filter(l =>
+            !q || l.toLowerCase().includes(q) || modName.toLowerCase().includes(q) || unitName.toLowerCase().includes(q)
+          );
+          if (!matched.length) return;
+          modHtml += `<div class="module"><h3>${modName}</h3><ul>`;
+          matched.forEach(lesson => {
+            const encU = encodeURIComponent(unitName);
+            const encL = encodeURIComponent(lesson);
+            modHtml += `<li class="lesson-row">
+              <span class="lesson-name">${lesson}</span>
+              <span class="lesson-links">
+                <a class="mini-link mini-p" title="Practice" href="practice-quiz.html?mode=practice&trimester=${encU}&lesson=${encL}">P</a>
+                <a class="mini-link mini-q" title="Quiz" href="practice-quiz.html?mode=quiz&trimester=${encU}&lesson=${encL}">Q</a>
+                <a class="mini-link mini-g" title="Play Chutes & Ladders" href="chutes-and-ladders.html?trimester=${encU}&lesson=${encL}">G</a>
+              </span>
+            </li>`;
+          });
+          modHtml += `</ul></div>`;
+        });
+        if (!modHtml) return;
+        const encU = encodeURIComponent(unitName);
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <div class="card-header">
+            <h2>${unitName}</h2>
+            <div class="trimester-actions">
+              <a class="tri-btn tri-p" title="Practice all lessons in ${unitName}" href="practice-quiz.html?mode=practice&trimester=${encU}">Practice</a>
+              <a class="tri-btn tri-q" title="Quiz all lessons in ${unitName}" href="practice-quiz.html?mode=quiz&trimester=${encU}">Quiz</a>
+              <a class="tri-btn tri-g" title="Chutes & Ladders for ${unitName}" href="chutes-and-ladders.html?trimester=${encU}">Game</a>
+            </div>
+          </div>
+          ${modHtml}`;
+        grid.appendChild(card);
+      });
+    }
+
+    renderGrid();
+
+    fetch("questions.json")
+      .then(r => { if (!r.ok) throw new Error("No questions.json"); return r.json(); })
+      .then(data => {
+        const qs = data.questions || [];
+        if (!qs.length) return;
+        document.getElementById("question-count").textContent = qs.length;
+        const lessonSet = new Set();
+        const dynamicUnits = {};
+        qs.forEach(q => {
+          lessonSet.add(q.lesson);
+          if (!dynamicUnits[q.unit]) dynamicUnits[q.unit] = {};
+          if (!dynamicUnits[q.unit][q.module]) dynamicUnits[q.unit][q.module] = new Set();
+          dynamicUnits[q.unit][q.module].add(q.lesson);
+        });
+        document.getElementById("lesson-count").textContent = lessonSet.size;
+        unitsData = dynamicUnits;
+        renderGrid(document.getElementById("searchInput").value);
+      })
+      .catch(() => {});
+
+    document.getElementById("searchInput").addEventListener("input", e => renderGrid(e.target.value));
+  </script>
+</body>
+</html>
